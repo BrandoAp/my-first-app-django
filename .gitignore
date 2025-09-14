@@ -1,0 +1,51 @@
+# Archivos y carpetas de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.env
+.env*
+
+# Archivos de migraciones de Django
+app_api/migrations/*.pyc
+app_api/migrations/*.py
+!app_api/migrations/__init__.py
+
+# Archivos de configuración y entorno
+*.sqlite3
+*.db
+*.log
+*.pot
+*.mo
+*.swp
+*.swo
+
+# Archivos de VS Code
+.vscode/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de dependencias
+venv/
+ENV/
+
+# Archivos de compilación
+build/
+dist/
+*.egg-info/
+
+# Archivos de templates compilados
+*.html
+!app_api/templates/
+
+# Otros
+*.bak
+*.tmp
+
+# Ignorar todo lo que no sea código fuente
+!manage.py
+!config/
+!app_api/
